@@ -1,0 +1,8 @@
+// The real address, then the same with the network cut. bun test/live.ts <url>
+import { open } from './driver'; const url = process.argv[2], b = await open(390, 844); let ok = false;
+for (let i = 0; i < 40 && !ok; i++) { ok = (await fetch(url + 'sw.js', { cache: 'no-store' })).ok; if (!ok) await b.sleep(3000); } console.log('site up:', ok);
+for (const f of ['manifest.webmanifest', 'icon-180.png', 'demo/athlete.glb', 'demo/march.glb']) { const r = await fetch(url + f); console.log(f, r.status, r.headers.get('content-type')); }
+const demo = `document.querySelector('canvas')&&!document.querySelector('.load')`;
+await b.send('Page.navigate', { url }); await b.until(`document.body.innerText.includes('Set me up')`, 20000); await b.until(demo, 20000); await b.until(`navigator.serviceWorker.ready.then(()=>true)`, 40000); console.log('loaded, offline copy ready');
+await b.send('Network.enable'); await b.send('Network.emulateNetworkConditions', { offline: true, latency: 0, downloadThroughput: 0, uploadThroughput: 0 }); await b.send('Page.reload'); await b.until(`document.body.innerText.includes('Set me up')`, 15000); await b.until(demo, 15000);
+await b.tap('Set me up'); await b.tap('I answered no to every question'); await b.tap('Next'); await b.tap('More than 10 weeks'); await b.tap('Next'); await b.tap('Next'); await b.tap('Next'); await b.tap('Next'); await b.tap('Next'); await b.tap('Do 10 minutes now'); await b.until(demo, 15000); await b.sleep(400); await b.shot('live'); console.log('offline: setup and workout work'); console.log('errors:', b.errors.map(e => e.slice(0, 200)).join('\n') || 'none'); await b.close(); process.exit(0);
