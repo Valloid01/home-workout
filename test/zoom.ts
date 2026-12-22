@@ -1,0 +1,8 @@
+// bun test/zoom.ts <out> <id> <t> <yaw> <target> <distance> [pitch]
+import { open } from './driver'; import { join } from 'node:path'; import { writeFileSync } from 'node:fs';
+const [out, id, t, yaw, target, distance, pitch = '.1'] = process.argv.slice(2), root = join(import.meta.dir, '..');
+const html = `<script type="importmap">{"imports":{"three":"/node_modules/three/build/three.module.js","three/addons/":"/node_modules/three/examples/jsm/"}}</script><body style="margin:0;background:#f6d98f"><div id="v" style="width:600px;height:600px"></div>`;
+const s = Bun.serve({ port: 0, hostname: '127.0.0.1', async fetch(r) { const p = decodeURIComponent(new URL(r.url).pathname); if (p === '/') return new Response(html, { headers: { 'content-type': 'text/html' } }); const f = Bun.file(join(root, p)); return await f.exists() ? new Response(f) : new Response('no', { status: 404 }); } });
+const m = await Bun.file(join(root, `src/data/moves/${id}.json`)).json(), b = await open(600, 600, false); await b.send('Page.navigate', { url: s.url.href }); await b.until(`document.querySelector('#v')`);
+await b.js(`import('/src/viewer.js').then(async({mount})=>{const w=await mount(document.querySelector('#v'),{base:'/public/demo/',clip:'${id}',primary:${JSON.stringify(m.primary)},secondary:${JSON.stringify(m.secondary)},yaw:${yaw},target:${target},distance:${distance},pitch:${pitch}});w.seek(${t},${yaw})})`); await b.sleep(300);
+const shot = await b.send('Page.captureScreenshot', { format: 'png' }); writeFileSync(join(root, '../shots', out + '.png'), Buffer.from(shot.data, 'base64')); await b.close(); s.stop(true); process.exit(0);

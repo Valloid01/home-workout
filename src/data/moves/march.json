@@ -1,0 +1,18 @@
+{
+  "id": "march",
+  "name": "March on the spot",
+  "primary": ["hip_flexors", "quads"],
+  "secondary": ["calves", "glutes", "abs", "shoulders"],
+  "view": {"yaw": -0.75, "target": 0.86, "distance": 4.35},
+  "cues": [
+    {"until": 1, "text": "Left knee up, right arm forward"},
+    {"until": 2, "text": "Right knee up, left arm forward"}
+  ],
+  "steps": [
+    "Stand tall and march on the spot at an easy pace.",
+    "Lift each knee to a comfortable height and put the foot down softly.",
+    "Swing your arms in time with your steps, elbows bent and hands relaxed."
+  ],
+  "avoid": ["Leaning back as your knee lifts", "Stamping your feet"],
+  "sources": ["https://www.nhs.uk/live-well/exercise/how-to-warm-up-before-exercising/"]
+}

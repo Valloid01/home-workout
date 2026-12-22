@@ -1,0 +1,28 @@
+{
+  "id": "knee_push_up",
+  "name": "Knee push-up",
+  "primary": ["chest", "triceps"],
+  "secondary": ["shoulders", "abs"],
+  "view": { "yaw": -0.8, "target": 0.3, "distance": 4.7 },
+  "cues": [
+    { "until": 0.4, "text": "Straight line from knees to head" },
+    { "until": 2.4, "text": "Lower slowly, elbows angled back" },
+    { "until": 2.75, "text": "Elbows bent to about a right angle" },
+    { "until": 5.0, "text": "Push the floor away" }
+  ],
+  "steps": [
+    "Kneel on a mat and walk your hands forward, a little wider than your shoulders.",
+    "Bring your hips forward so you are straight from knees to head.",
+    "Lower slowly until your elbows are bent to about a right angle, or lower if you can stay straight.",
+    "Push back up until your arms are straight."
+  ],
+  "avoid": [
+    "Bottom sticking up",
+    "Lower back sagging",
+    "Elbows straight out to the sides"
+  ],
+  "sources": [
+    "https://www.acefitness.org/education-and-resources/lifestyle/exercise-library/13/bent-knee-push-up",
+    "https://www.harvardhealth.org/exercise-and-fitness/modify-your-push-ups-to-meet-your-fitness-level"
+  ]
+}

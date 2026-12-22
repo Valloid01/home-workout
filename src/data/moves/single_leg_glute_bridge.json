@@ -1,0 +1,22 @@
+{
+  "id": "single_leg_glute_bridge",
+  "name": "Single-leg glute bridge",
+  "primary": ["glutes", "hamstrings"],
+  "secondary": ["abs", "lower_back", "inner_thighs"],
+  "view": {"yaw": 0.9, "target": 0.44, "distance": 4.8},
+  "cues": [
+    {"until": 0.4, "text": "One foot flat, other leg held up"},
+    {"until": 1.9, "text": "Push through your heel, hips up"},
+    {"until": 2.7, "text": "Hips level, thighs side by side"},
+    {"until": 4.8, "text": "Lower slowly, leg stays up"},
+    {"until": 5.4, "text": "Touch down lightly"}
+  ],
+  "steps": [
+    "Lie on your back with one foot flat on the floor and hold the other leg out straight.",
+    "Squeeze your glutes and push through the planted foot to lift your hips, keeping them level.",
+    "Hold briefly in a straight line from shoulders to knee, then lower slowly.",
+    "Do all reps, then switch sides."
+  ],
+  "avoid": ["One hip dropping", "Arching your lower back", "Swinging the lifted leg"],
+  "sources": ["https://health.clevelandclinic.org/glute-bridges", "https://www.hingehealth.com/gb/en/resources/articles/leg-bridge/"]
+}

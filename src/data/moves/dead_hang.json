@@ -1,0 +1,19 @@
+{
+  "id": "dead_hang",
+  "name": "Dead hang",
+  "primary": ["forearms", "lats"],
+  "secondary": ["shoulders", "upper_back", "abs"],
+  "view": { "yaw": -0.6, "target": 1.25, "distance": 5.6 },
+  "cues": [
+    { "until": 2.0, "text": "Shoulders away from your ears" },
+    { "until": 4.0, "text": "Breathe slowly, body still" }
+  ],
+  "steps": [
+    "Hold the bar with both hands, palms facing away, about shoulder-width apart. Use a box to reach it.",
+    "Take your feet off the floor and let your arms go straight.",
+    "Gently pull your shoulders down, away from your ears, and tighten your belly.",
+    "Hold for 10 to 30 seconds, then step down."
+  ],
+  "avoid": ["Shoulders creeping up to your ears", "Swinging", "Hanging until your grip gives out"],
+  "sources": ["https://experiencelife.lifetime.life/article/the-benefits-of-the-dead-hang/"]
+}

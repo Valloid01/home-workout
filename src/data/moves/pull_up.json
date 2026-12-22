@@ -1,0 +1,21 @@
+{
+  "id": "pull_up",
+  "name": "Pull-up",
+  "primary": ["lats", "upper_back", "biceps"],
+  "secondary": ["forearms", "shoulders", "abs"],
+  "view": { "yaw": -0.7, "target": 1.35, "distance": 5.9 },
+  "cues": [
+    { "until": 0.4, "text": "Arms straight, shoulders down" },
+    { "until": 1.9, "text": "Drive your elbows down to your sides" },
+    { "until": 2.3, "text": "Chin over the bar" },
+    { "until": 4.8, "text": "Lower slowly until arms are straight" }
+  ],
+  "steps": [
+    "Hold the bar a little wider than your shoulders, palms facing away, and hang with straight arms.",
+    "Pull your shoulder blades down and back, and tighten your belly.",
+    "Pull your elbows down towards your sides until your chin is over the bar.",
+    "Lower slowly all the way to straight arms."
+  ],
+  "avoid": ["Swinging or kicking", "Stopping before your arms are straight", "Shrugging at the bottom"],
+  "sources": ["https://www.acefitness.org/resources/everyone/exercise-library/191/pull-ups/"]
+}

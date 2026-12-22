@@ -1,0 +1,20 @@
+{
+  "id": "band_pull_apart",
+  "name": "Band pull-apart",
+  "primary": ["upper_back", "shoulders"],
+  "secondary": ["forearms"],
+  "view": { "yaw": -0.45, "target": 0.95, "distance": 4.6 },
+  "cues": [
+    { "until": 0.4, "text": "Arms straight in front, palms down" },
+    { "until": 1.5, "text": "Pull the band wide" },
+    { "until": 1.9, "text": "Band to chest, shoulders low" },
+    { "until": 4.0, "text": "Bring your hands back slowly" }
+  ],
+  "steps": [
+    "Stand tall and hold the band in front of you, hands about shoulder-width apart, palms down.",
+    "Keep your arms straight and open them out to your sides until the band reaches your chest.",
+    "Return slowly and keep a little pull on the band the whole time."
+  ],
+  "avoid": ["Lifting your shoulders to your ears", "Bending your elbows to cheat", "Arching your lower back"],
+  "sources": ["https://www.hingehealth.com/gb/en/resources/articles/band-pull-aparts/"]
+}

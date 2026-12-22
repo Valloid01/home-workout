@@ -1,0 +1,26 @@
+{
+  "id": "side_plank",
+  "name": "Side plank",
+  "primary": ["obliques"],
+  "secondary": ["abs", "shoulders", "glutes"],
+  "view": { "yaw": -0.65, "target": 0.35, "distance": 4.95 },
+  "cues": [
+    { "until": 2.0, "text": "Elbow right under your shoulder" },
+    { "until": 4.0, "text": "Hips high, keep breathing" }
+  ],
+  "steps": [
+    "Lie on your side with your elbow right under your shoulder and your feet stacked.",
+    "Lift your hips until you are straight from head to feet.",
+    "Rest your top hand on your hip, keep your chest open and keep breathing.",
+    "Hold for your time, then switch sides."
+  ],
+  "avoid": [
+    "Hips dropping",
+    "Top shoulder rolling forward",
+    "Head hanging down"
+  ],
+  "sources": [
+    "https://acefitness.org/exerciselibrary/101/side-plank-with-straight-leg",
+    "https://ucalgary.ca/shred-injuries/all-sports/basketball/side-plank-elbow"
+  ]
+}

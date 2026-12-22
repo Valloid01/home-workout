@@ -1,0 +1,22 @@
+{
+  "id": "split_squat",
+  "name": "Split squat",
+  "primary": ["quads", "glutes"],
+  "secondary": ["hamstrings", "inner_thighs", "abs"],
+  "view": {"yaw": 1.05, "target": 0.8, "distance": 4.35},
+  "cues": [
+    {"until": 0.3, "text": "Long stance, back heel up"},
+    {"until": 2.4, "text": "Drop straight down, chest tall"},
+    {"until": 2.8, "text": "Back knee just above the floor"},
+    {"until": 4.2, "text": "Push through your front foot"},
+    {"until": 5, "text": "Both feet stay where they are"}
+  ],
+  "steps": [
+    "Stand with one foot well in front of the other, feet hip-width apart, back heel lifted.",
+    "Put your hands on your hips and lower straight down until your front knee is at about a right angle.",
+    "Push through your whole front foot to rise. Your feet do not move between reps.",
+    "Do all reps, then switch sides."
+  ],
+  "avoid": ["Front knee caving in", "Leaning your chest forward", "Feet in one line like a tightrope"],
+  "sources": ["https://www.nike.com/ie/a/how-and-why-to-do-a-split-squat"]
+}

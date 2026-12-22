@@ -1,0 +1,21 @@
+{
+  "id": "glute_bridge",
+  "name": "Glute bridge",
+  "primary": ["glutes"],
+  "secondary": ["hamstrings", "abs", "lower_back"],
+  "view": {"yaw": 0.9, "target": 0.34, "distance": 4.6},
+  "cues": [
+    {"until": 0.4, "text": "Feet flat, tummy gently tight"},
+    {"until": 1.8, "text": "Push through your heels, hips up"},
+    {"until": 2.8, "text": "Squeeze: knees to shoulders in line"},
+    {"until": 4.8, "text": "Lower slowly"},
+    {"until": 5.4, "text": "Touch down lightly"}
+  ],
+  "steps": [
+    "Lie on your back with knees bent, feet flat and hip-width apart, heels near your bottom.",
+    "Tighten your tummy and squeeze your glutes, then push through your heels to lift your hips.",
+    "Stop when your knees, hips and shoulders make a straight line. Hold briefly, then lower slowly."
+  ],
+  "avoid": ["Arching your lower back", "Pushing with your arms or neck", "Feet too far from your bottom"],
+  "sources": ["https://www.nasm.org/resource-center/blog/training/why-the-glute-bridge-belongs-in-almost-every-client-program", "https://health.clevelandclinic.org/glute-bridges"]
+}

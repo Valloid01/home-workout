@@ -1,0 +1,21 @@
+{
+  "id": "pallof_press",
+  "name": "Pallof press",
+  "primary": ["obliques", "abs"],
+  "secondary": ["glutes", "shoulders", "upper_back"],
+  "view": { "yaw": 0.45, "target": 0.88, "distance": 4.9 },
+  "cues": [
+    { "until": 0.5, "text": "Hands at your chest, belly tight" },
+    { "until": 1.9, "text": "Press straight out in front" },
+    { "until": 2.9, "text": "Hold, don't let the band turn you" },
+    { "until": 5.0, "text": "Bring your hands back slowly" }
+  ],
+  "steps": [
+    "Fix a band at chest height and stand side-on to it. Step away until it pulls on your hands.",
+    "Hold the band at your chest with both hands, feet shoulder-width apart, knees soft.",
+    "Press straight out, pause with your arms long, then bring your hands back slowly.",
+    "Do all reps, then turn round and switch sides."
+  ],
+  "avoid": ["Twisting towards the band", "Hands drifting to one side", "Standing so far away that you lose your form"],
+  "sources": ["https://barbend.com/pallof-press/"]
+}

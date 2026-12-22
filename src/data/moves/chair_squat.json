@@ -1,0 +1,22 @@
+{
+  "id": "chair_squat",
+  "name": "Chair squat",
+  "primary": ["quads", "glutes"],
+  "secondary": ["hamstrings", "abs"],
+  "view": {"yaw": 0.95, "target": 0.82, "distance": 4.9},
+  "cues": [
+    {"until": 0.4, "text": "Stand tall, chair just behind you"},
+    {"until": 2.5, "text": "Reach forward, sit back slowly"},
+    {"until": 3.3, "text": "Touch the seat, stay braced"},
+    {"until": 4.9, "text": "Lean in, push through your feet"},
+    {"until": 6, "text": "Stand tall"}
+  ],
+  "steps": [
+    "Stand just in front of a solid chair that will not slide, feet about shoulder-width apart.",
+    "Reach your arms forward, push your hips back and lower slowly until you touch the seat.",
+    "Lean your chest forward a little, then push through your feet to stand without using your hands.",
+    "If that is too hard, put your hands on the seat or your thighs to help."
+  ],
+  "avoid": ["Dropping onto the seat", "Knees caving in", "Looking down at the floor"],
+  "sources": ["https://www.nhs.uk/live-well/exercise/strength-exercises/", "https://www.kentcht.nhs.uk/leaflet/strengthening-exercises-falls/"]
+}

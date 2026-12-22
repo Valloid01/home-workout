@@ -1,0 +1,19 @@
+{
+  "id": "suitcase_carry",
+  "name": "Suitcase carry",
+  "primary": ["obliques", "forearms"],
+  "secondary": ["abs", "glutes", "shoulders", "lats"],
+  "view": { "yaw": 0.5, "target": 0.92, "distance": 4.35 },
+  "cues": [
+    { "until": 1.3, "text": "Stand tall, shoulders level" },
+    { "until": 2.6, "text": "Slow steps, don't lean" }
+  ],
+  "steps": [
+    "Hold one dumbbell at your side, with a small gap between the weight and your leg.",
+    "Stand tall with your shoulders level and your belly tight.",
+    "Walk slowly, or march on the spot if you are short of room, without leaning to either side.",
+    "Carry for your set time, then switch sides."
+  ],
+  "avoid": ["Leaning towards or away from the weight", "Shrugging the loaded shoulder", "Rushing your steps"],
+  "sources": ["https://nfpt.com/suitcase-carries-how-to-do/"]
+}

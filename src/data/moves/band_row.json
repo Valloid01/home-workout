@@ -1,0 +1,21 @@
+{
+  "id": "band_row",
+  "name": "Band row",
+  "primary": ["upper_back", "lats"],
+  "secondary": ["biceps", "shoulders", "forearms"],
+  "view": { "yaw": -1.0, "target": 0.9, "distance": 4.8 },
+  "cues": [
+    { "until": 0.4, "text": "Stand tall, arms long, band snug" },
+    { "until": 1.6, "text": "Pull your elbows back past your ribs" },
+    { "until": 2.0, "text": "Squeeze your shoulder blades" },
+    { "until": 4.2, "text": "Let the band back slowly" }
+  ],
+  "steps": [
+    "Fix the band to something solid in front of you at about chest height. Check that it cannot slip.",
+    "Hold one end in each hand and step back until your arms are straight and the band is snug.",
+    "Pull towards your ribs, elbows close to your sides, and squeeze your shoulder blades together.",
+    "Straighten your arms slowly without letting the band pull you forward."
+  ],
+  "avoid": ["Leaning back to pull", "Shrugging your shoulders", "Letting the band snap back"],
+  "sources": ["https://www.hingehealth.com/gb/en/resources/articles/shoulder-rows/", "https://www.columbiadoctors.org/health-library/multimedia/resisted-row-1/"]
+}

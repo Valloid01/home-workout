@@ -1,0 +1,27 @@
+{
+  "id": "incline_push_up",
+  "name": "Incline push-up",
+  "primary": ["chest", "triceps"],
+  "secondary": ["shoulders", "abs"],
+  "view": { "yaw": -0.8, "target": 0.45, "distance": 4.7 },
+  "cues": [
+    { "until": 0.4, "text": "Hands on the edge, body straight" },
+    { "until": 2.4, "text": "Lower your chest to the edge" },
+    { "until": 2.75, "text": "Chest close to the edge" },
+    { "until": 5.0, "text": "Push away, stay in one line" }
+  ],
+  "steps": [
+    "Put your hands on a bench or step that cannot slide, a little wider than your shoulders.",
+    "Step your feet back until you are straight from head to heels.",
+    "Lower slowly until your chest is close to the edge, elbows about halfway out from your sides.",
+    "Push back up. A higher surface makes it easier."
+  ],
+  "avoid": [
+    "Hips sagging",
+    "Elbows straight out to the sides",
+    "Using a surface that can slide"
+  ],
+  "sources": [
+    "https://www.nasm.org/resource-center/exercise-library/incline-push-up"
+  ]
+}

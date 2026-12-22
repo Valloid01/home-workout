@@ -1,0 +1,22 @@
+{
+  "id": "bulgarian_split_squat",
+  "name": "Bulgarian split squat",
+  "primary": ["quads", "glutes"],
+  "secondary": ["hamstrings", "inner_thighs", "abs"],
+  "view": {"yaw": 1.05, "target": 0.84, "distance": 4.6},
+  "cues": [
+    {"until": 0.3, "text": "Laces on the bench, chest tall"},
+    {"until": 2.4, "text": "Bend your front knee, sink slowly"},
+    {"until": 2.8, "text": "Front thigh about level"},
+    {"until": 4.2, "text": "Push through your front foot"},
+    {"until": 5, "text": "Let the weights hang still"}
+  ],
+  "steps": [
+    "Stand in front of a bench with a dumbbell in each hand and rest the top of one foot on it behind you.",
+    "Lower slowly until your front thigh is about level with the floor, chest up.",
+    "Push through your whole front foot to stand. Your back leg only helps you balance.",
+    "Do all reps, then switch sides."
+  ],
+  "avoid": ["Front knee caving in", "Leaning far forward", "Pushing off your back foot"],
+  "sources": ["https://www.nasm.org/resource-center/exercise-library/bulgarian-split-squat"]
+}

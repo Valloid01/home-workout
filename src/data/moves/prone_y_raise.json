@@ -1,0 +1,49 @@
+{
+  "id": "prone_y_raise",
+  "name": "Prone Y raise",
+  "primary": [
+    "upper_back",
+    "shoulders"
+  ],
+  "secondary": [
+    "lower_back"
+  ],
+  "view": {
+    "yaw": 2.65,
+    "target": 0.12,
+    "distance": 5.4,
+    "pitch": 0.95
+  },
+  "cues": [
+    {
+      "until": 0.4,
+      "text": "Forehead down, arms in a Y, thumbs up"
+    },
+    {
+      "until": 1.5,
+      "text": "Lift your arms, thumbs to the ceiling"
+    },
+    {
+      "until": 2.1,
+      "text": "Hold, neck relaxed"
+    },
+    {
+      "until": 4.2,
+      "text": "Lower slowly to the floor"
+    }
+  ],
+  "steps": [
+    "Lie face down with your forehead resting on the mat.",
+    "Reach your arms up and out so your body makes a Y shape, thumbs pointing to the ceiling.",
+    "Lift both arms with your upper back, as high as you can while your chest and head stay down.",
+    "Pause, then lower your arms slowly."
+  ],
+  "avoid": [
+    "Lifting your head or chest",
+    "Shrugging towards your ears",
+    "Swinging your arms up"
+  ],
+  "sources": [
+    "https://www.rehabhero.ca/exercise/prone-y-raise"
+  ]
+}

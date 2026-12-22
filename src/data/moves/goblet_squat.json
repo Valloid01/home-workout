@@ -1,0 +1,20 @@
+{
+  "id": "goblet_squat",
+  "name": "Goblet squat",
+  "primary": ["quads", "glutes"],
+  "secondary": ["hamstrings", "inner_thighs", "abs"],
+  "view": { "yaw": -0.75, "target": 0.84, "distance": 4.35 },
+  "cues": [
+    { "until": 0.4, "text": "Stand tall, weight at your chest" },
+    { "until": 2.4, "text": "Sit back and down, knees follow toes" },
+    { "until": 3.1, "text": "Thighs level, heels down" },
+    { "until": 5.0, "text": "Push through your heels" }
+  ],
+  "steps": [
+    "Cup the top of the dumbbell in both hands and keep it close.",
+    "Lower under control until your thighs are level, or as far as feels comfortable.",
+    "Keep your chest up, heels down and knees in line with your toes."
+  ],
+  "avoid": ["Knees caving in", "Leaning too far forward"],
+  "sources": ["https://www.nasm.org/resource-center/exercise-library/goblet-squat"]
+}

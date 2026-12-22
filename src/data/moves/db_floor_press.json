@@ -1,0 +1,27 @@
+{
+  "id": "db_floor_press",
+  "name": "Dumbbell floor press",
+  "primary": ["chest", "triceps"],
+  "secondary": ["shoulders"],
+  "view": { "yaw": -2.1, "target": 0.4, "distance": 4.7 },
+  "cues": [
+    { "until": 0.4, "text": "Arms straight above your chest" },
+    { "until": 2.4, "text": "Lower slowly, forearms upright" },
+    { "until": 2.75, "text": "Upper arms touch the floor lightly" },
+    { "until": 5.0, "text": "Press up over your chest" }
+  ],
+  "steps": [
+    "Lie on your back with your knees bent and feet flat, a dumbbell in each hand.",
+    "Start with your arms straight above your chest.",
+    "Lower slowly with your elbows about halfway out from your sides until your upper arms touch the floor.",
+    "Pause without relaxing, then press back up."
+  ],
+  "avoid": [
+    "Bouncing your arms off the floor",
+    "Elbows straight out to the sides",
+    "Wrists bending back"
+  ],
+  "sources": [
+    "https://www.garagegymreviews.com/floor-press-exercise"
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "push_up",
+  "name": "Push-up",
+  "primary": ["chest", "triceps"],
+  "secondary": ["shoulders", "abs", "glutes"],
+  "view": { "yaw": -0.8, "target": 0.3, "distance": 4.7 },
+  "cues": [
+    { "until": 0.4, "text": "Arms straight, body in one line" },
+    { "until": 2.4, "text": "Lower slowly, elbows angled back" },
+    { "until": 2.75, "text": "Chest just above the floor" },
+    { "until": 5.0, "text": "Push the floor away" }
+  ],
+  "steps": [
+    "Put your hands a little wider than your shoulders and step back onto your toes.",
+    "Squeeze your tummy and glutes so you are straight from head to heels.",
+    "Lower slowly until your chest is just above the floor, elbows about halfway out from your sides.",
+    "Push back up until your arms are straight, moving your whole body as one piece."
+  ],
+  "avoid": [
+    "Hips sagging or sticking up",
+    "Elbows straight out to the sides",
+    "Letting your head drop"
+  ],
+  "sources": [
+    "https://www.acefitness.org/resources/everyone/exercise-library/41/push-up/"
+  ]
+}

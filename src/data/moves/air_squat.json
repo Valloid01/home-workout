@@ -1,0 +1,21 @@
+{
+  "id": "air_squat",
+  "name": "Bodyweight squat",
+  "primary": ["quads", "glutes"],
+  "secondary": ["hamstrings", "inner_thighs", "abs"],
+  "view": {"yaw": -0.75, "target": 0.84, "distance": 4.7},
+  "cues": [
+    {"until": 0.4, "text": "Stand tall, toes slightly out"},
+    {"until": 2.4, "text": "Hips back and down, arms forward"},
+    {"until": 2.9, "text": "Thighs level, heels down"},
+    {"until": 4.2, "text": "Push through your heels"},
+    {"until": 5, "text": "Stand tall, squeeze your glutes"}
+  ],
+  "steps": [
+    "Stand with your feet about shoulder-width apart and your toes turned out slightly.",
+    "Reach your arms forward as you push your hips back and bend your knees.",
+    "Go down until your thighs are level, or as far as feels comfortable, then push back up through your heels."
+  ],
+  "avoid": ["Heels lifting off the floor", "Knees caving in", "Rounding your lower back"],
+  "sources": ["https://www.crossfit.com/essentials/essential-air-squat", "https://www.healthline.com/health/air-squats", "https://www.nhs.uk/live-well/exercise/strength-exercises/"]
+}

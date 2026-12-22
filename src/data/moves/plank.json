@@ -1,0 +1,26 @@
+{
+  "id": "plank",
+  "name": "Forearm plank",
+  "primary": ["abs"],
+  "secondary": ["shoulders", "glutes", "obliques", "quads"],
+  "view": { "yaw": -0.8, "target": 0.25, "distance": 4.7 },
+  "cues": [
+    { "until": 2.0, "text": "Straight line from head to heels" },
+    { "until": 4.0, "text": "Squeeze your glutes, keep breathing" }
+  ],
+  "steps": [
+    "Rest on your forearms with your elbows right under your shoulders.",
+    "Step your feet back and lift onto your toes.",
+    "Squeeze your tummy and glutes so you are straight from head to heels, and look at your hands.",
+    "Hold and keep breathing. Stop when you can no longer stay straight."
+  ],
+  "avoid": [
+    "Hips sagging",
+    "Bottom sticking up",
+    "Holding your breath"
+  ],
+  "sources": [
+    "https://www.nike.com/a/how-to-do-a-proper-forearm-plank",
+    "https://howdyhealth.tamu.edu/core-exercises-for-strength-and-stability/"
+  ]
+}

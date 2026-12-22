@@ -1,0 +1,21 @@
+{
+  "id": "db_bent_over_row",
+  "name": "Bent-over dumbbell row",
+  "primary": ["upper_back", "lats"],
+  "secondary": ["biceps", "shoulders", "lower_back", "hamstrings"],
+  "view": { "yaw": -1.0, "target": 0.72, "distance": 4.1 },
+  "cues": [
+    { "until": 0.4, "text": "Hips back, back flat, arms long" },
+    { "until": 1.7, "text": "Drive your elbows back to your hips" },
+    { "until": 2.1, "text": "Squeeze your shoulder blades" },
+    { "until": 4.6, "text": "Lower slowly, body stays still" }
+  ],
+  "steps": [
+    "Hold a dumbbell in each hand, palms facing each other, feet hip-width apart.",
+    "Soften your knees and push your hips back until your body leans well forward with a flat back.",
+    "Pull both weights towards your hips until your upper arms are about level with your back.",
+    "Lower them slowly until your arms are straight. Your body stays at the same angle."
+  ],
+  "avoid": ["Rounding your back", "Standing up a little with each rep", "Shrugging towards your ears"],
+  "sources": ["https://www.puregym.com/exercises/back/rows/dumbbell-bent-over-row/"]
+}

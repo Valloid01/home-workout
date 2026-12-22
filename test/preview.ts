@@ -1,0 +1,4 @@
+// The app inside a sandboxed frame with storage forbidden, like an embedded preview.
+import { open, serve } from './driver'; const s = serve(), b = await open(390, 844);
+const h = Bun.serve({ port: 0, hostname: '127.0.0.1', async fetch(r) { const p = new URL(r.url).pathname; if (p === '/host') return new Response('<body style="margin:0"><iframe sandbox="allow-scripts" src="/index.html" style="border:0;width:390px;height:844px"></iframe>', { headers: { 'content-type': 'text/html' } }); const f = Bun.file('dist' + p); return await f.exists() ? new Response(f, { headers: { 'access-control-allow-origin': '*' } }) : new Response('no', { status: 404 }); } });
+await b.send('Page.navigate', { url: h.url.href + 'host' }); await b.sleep(5000); await b.shot('preview'); console.log('errors:', b.errors.map(e => e.slice(0, 160)).join('\n') || 'none'); await b.close(); process.exit(0);

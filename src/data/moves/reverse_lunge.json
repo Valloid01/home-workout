@@ -1,0 +1,22 @@
+{
+  "id": "reverse_lunge",
+  "name": "Reverse lunge",
+  "primary": ["quads", "glutes"],
+  "secondary": ["hamstrings", "calves", "abs"],
+  "view": {"yaw": 1.05, "target": 0.84, "distance": 4.6},
+  "cues": [
+    {"until": 0.4, "text": "Stand tall, feet hip-width apart"},
+    {"until": 1.7, "text": "Step one foot straight back"},
+    {"until": 3.2, "text": "Lower until both knees are bent"},
+    {"until": 4.3, "text": "Push through your front foot"},
+    {"until": 5.6, "text": "Bring your back foot home"}
+  ],
+  "steps": [
+    "Stand tall with your hands on your hips and your feet hip-width apart.",
+    "Step one foot straight back onto the ball of the foot and lower until both knees are at about right angles.",
+    "Push through your front foot and bring the back foot home. The front foot stays planted.",
+    "Do all reps, then switch sides."
+  ],
+  "avoid": ["Front knee drifting inward", "Stepping behind your front foot", "Rushing the way down"],
+  "sources": ["https://www.onepeloton.com/en-GB/blog/reverse-lunge"]
+}

@@ -1,0 +1,27 @@
+{
+  "id": "db_overhead_press",
+  "name": "Dumbbell overhead press",
+  "primary": ["shoulders", "triceps"],
+  "secondary": ["upper_back", "abs"],
+  "view": { "yaw": -0.5, "target": 1.1, "distance": 5.5 },
+  "cues": [
+    { "until": 0.4, "text": "Stand tall, weights at your shoulders" },
+    { "until": 1.8, "text": "Press up, keep your ribs down" },
+    { "until": 2.3, "text": "Arms straight, weights over shoulders" },
+    { "until": 5.0, "text": "Lower slowly to your shoulders" }
+  ],
+  "steps": [
+    "Stand with your feet about hip-width apart and hold the dumbbells just above your shoulders.",
+    "Tighten your tummy and glutes so your back stays still.",
+    "Press up until your arms are straight over your shoulders.",
+    "Lower slowly back to your shoulders."
+  ],
+  "avoid": [
+    "Leaning back as you press",
+    "Pressing the weights out in front",
+    "Using your knees to push"
+  ],
+  "sources": [
+    "https://barbend.com/overhead-press/"
+  ]
+}

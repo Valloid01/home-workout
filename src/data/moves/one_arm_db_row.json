@@ -1,0 +1,21 @@
+{
+  "id": "one_arm_db_row",
+  "name": "One-arm dumbbell row",
+  "primary": ["lats", "upper_back"],
+  "secondary": ["biceps", "shoulders", "forearms", "abs"],
+  "view": { "yaw": 1.05, "target": 0.6, "distance": 4.7 },
+  "cues": [
+    { "until": 0.4, "text": "Flat back, arm long" },
+    { "until": 1.7, "text": "Pull your elbow back to your hip" },
+    { "until": 2.1, "text": "Pause, chest facing the floor" },
+    { "until": 4.6, "text": "Lower slowly, back stays flat" }
+  ],
+  "steps": [
+    "Put one knee and the same-side hand on a bench, with your other foot flat on the floor.",
+    "Let the dumbbell hang straight under your shoulder and make your back flat like a table.",
+    "Pull the weight towards your hip, keeping your arm close to your body, then lower it slowly.",
+    "Do all reps, then switch sides."
+  ],
+  "avoid": ["Twisting your body to lift the weight", "Letting your lower back sag", "Letting the shoulder drop at the bottom"],
+  "sources": ["https://www.acefitness.org/resources/everyone/exercise-library/126/single-arm-row/"]
+}

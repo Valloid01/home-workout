@@ -1,0 +1,30 @@
+{
+  "id": "bird_dog",
+  "name": "Bird dog",
+  "primary": ["lower_back", "glutes"],
+  "secondary": ["abs", "shoulders", "hamstrings"],
+  "view": { "yaw": -0.85, "target": 0.4, "distance": 5.5 },
+  "cues": [
+    { "until": 0.3, "text": "Hands under shoulders, knees under hips" },
+    { "until": 2.0, "text": "Reach one arm and the other leg long" },
+    { "until": 2.7, "text": "Pause, hips level" },
+    { "until": 3.9, "text": "Lower slowly" },
+    { "until": 6.0, "text": "Now the other arm and leg" },
+    { "until": 6.7, "text": "Pause, hips level" },
+    { "until": 8.0, "text": "Lower slowly" }
+  ],
+  "steps": [
+    "Start on hands and knees, hands under your shoulders and knees under your hips.",
+    "Tighten your tummy and keep your back still.",
+    "Reach one arm forward and the opposite leg back until both are level with the floor.",
+    "Pause, lower slowly, then do the other side."
+  ],
+  "avoid": [
+    "Hips tipping to one side",
+    "Lower back arching",
+    "Lifting the leg too high"
+  ],
+  "sources": [
+    "https://howdyhealth.tamu.edu/core-exercises-for-strength-and-stability/"
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "id": "step_up",
+  "name": "Step-up",
+  "primary": ["quads", "glutes"],
+  "secondary": ["hamstrings", "calves", "inner_thighs", "abs"],
+  "view": {"yaw": 0.95, "target": 0.98, "distance": 5.4},
+  "cues": [
+    {"until": 0.4, "text": "Whole foot flat on the step"},
+    {"until": 1.3, "text": "Lean in, weight on the front foot"},
+    {"until": 2.5, "text": "Stand up with your top leg"},
+    {"until": 3, "text": "Stand tall on both feet"},
+    {"until": 5.5, "text": "Lower slowly, one foot at a time"},
+    {"until": 6, "text": "Top foot stays on the step"}
+  ],
+  "steps": [
+    "Put one whole foot on a sturdy step that will not slide.",
+    "Shift your weight onto that foot and push through it to stand up, then bring the other foot up.",
+    "Lower the same foot back to the floor slowly. The leading foot stays on the step.",
+    "Do all reps, then switch sides."
+  ],
+  "avoid": ["Pushing off the bottom foot", "Dropping down fast", "Leaning too far forward"],
+  "sources": ["https://www.garagegymreviews.com/step-up-exercise"]
+}

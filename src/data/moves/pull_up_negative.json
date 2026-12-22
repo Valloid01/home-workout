@@ -1,0 +1,21 @@
+{
+  "id": "pull_up_negative",
+  "name": "Pull-up negative",
+  "primary": ["lats", "upper_back", "biceps"],
+  "secondary": ["forearms", "shoulders", "abs"],
+  "view": { "yaw": -0.95, "target": 1.3, "distance": 6.2 },
+  "cues": [
+    { "until": 0.5, "text": "Start with your chin over the bar" },
+    { "until": 4.5, "text": "Lower as slowly as you can" },
+    { "until": 5.9, "text": "Arms straight, feet back on the box" },
+    { "until": 8.4, "text": "Let your legs push you back up" }
+  ],
+  "steps": [
+    "Stand on a sturdy box so your chin is above the bar. Hold it a little wider than your shoulders, palms away.",
+    "Pull your shoulder blades down and back, then lift your feet off the box.",
+    "Lower yourself slowly until your arms are straight.",
+    "Put your feet on the box and use your legs to get back to the top."
+  ],
+  "avoid": ["Dropping quickly", "Swinging your legs", "Jumping down from the bar"],
+  "sources": ["https://www.healthline.com/health/negative-pull-ups", "https://www.acefitness.org/resources/everyone/exercise-library/191/pull-ups/"]
+}

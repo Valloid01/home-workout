@@ -1,0 +1,28 @@
+{
+  "id": "wall_push_up",
+  "name": "Wall push-up",
+  "primary": ["chest", "triceps"],
+  "secondary": ["shoulders", "abs"],
+  "view": { "yaw": -1.95, "target": 0.9, "distance": 4.5 },
+  "cues": [
+    { "until": 0.4, "text": "Hands on the wall, body straight" },
+    { "until": 2.4, "text": "Bend your elbows, lean in slowly" },
+    { "until": 2.75, "text": "Pause close to the wall" },
+    { "until": 5.0, "text": "Push the wall away" }
+  ],
+  "steps": [
+    "Stand a big step away from the wall with your hands flat on it at shoulder height.",
+    "Keep your body straight from head to heels and your feet flat.",
+    "Bend your elbows and bring your chest toward the wall, then push back to straight arms.",
+    "To make it harder, move your feet a little further back."
+  ],
+  "avoid": [
+    "Bending at the hips",
+    "Leading with your chin",
+    "Shoulders creeping up to your ears"
+  ],
+  "sources": [
+    "https://www.southtees.nhs.uk/resources/combined-press-ups/",
+    "https://www.harvardhealth.org/exercise-and-fitness/modify-your-push-ups-to-meet-your-fitness-level"
+  ]
+}

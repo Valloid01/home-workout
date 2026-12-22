@@ -1,0 +1,22 @@
+{
+  "id": "db_romanian_deadlift",
+  "name": "Dumbbell Romanian deadlift",
+  "primary": ["hamstrings", "glutes"],
+  "secondary": ["lower_back", "inner_thighs", "upper_back", "forearms"],
+  "view": {"yaw": 1.8, "target": 0.84, "distance": 4.5},
+  "cues": [
+    {"until": 0.4, "text": "Stand tall, soft knees"},
+    {"until": 2.7, "text": "Push your hips back, back flat"},
+    {"until": 3, "text": "Feel the back of your thighs"},
+    {"until": 4.5, "text": "Drive your hips forward"},
+    {"until": 5.4, "text": "Stand tall, shoulders back"}
+  ],
+  "steps": [
+    "Stand with feet hip-width apart, a dumbbell in each hand in front of your thighs, knees slightly bent.",
+    "Push your hips straight back and let the weights slide down close to your legs, back flat.",
+    "Stop when you feel a good stretch in the back of your thighs, between knee and mid-shin.",
+    "Push your hips forward to stand up tall."
+  ],
+  "avoid": ["Rounding your back", "Turning it into a squat", "Weights drifting away from your legs"],
+  "sources": ["https://www.nasm.org/resource-center/exercise-library/dumbbell-romanian-deadlift"]
+}

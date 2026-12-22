@@ -1,0 +1,30 @@
+{
+  "id": "dead_bug",
+  "name": "Dead bug",
+  "primary": ["abs"],
+  "secondary": ["obliques", "hip_flexors"],
+  "view": { "yaw": -0.85, "target": 0.4, "distance": 5.8 },
+  "cues": [
+    { "until": 0.3, "text": "Lower back flat on the floor" },
+    { "until": 2.2, "text": "Reach one arm and the other leg away" },
+    { "until": 2.7, "text": "Hover, back still flat" },
+    { "until": 3.9, "text": "Come back slowly" },
+    { "until": 6.2, "text": "Now the other arm and leg" },
+    { "until": 6.7, "text": "Hover, back still flat" },
+    { "until": 8.0, "text": "Come back slowly" }
+  ],
+  "steps": [
+    "Lie on your back with your arms pointing up and your knees bent over your hips.",
+    "Press your lower back gently into the floor and keep it there.",
+    "Slowly lower one arm behind you and straighten the opposite leg until both hover above the floor.",
+    "Come back slowly, then do the other side."
+  ],
+  "avoid": [
+    "Lower back lifting off the floor",
+    "Lowering further than you can control",
+    "Rushing"
+  ],
+  "sources": [
+    "https://www.hingehealth.com/resources/articles/deadbug/"
+  ]
+}
